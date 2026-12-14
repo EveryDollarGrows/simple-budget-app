@@ -33,6 +33,12 @@ Simple Budget helps individuals and families organize their monthly finances wit
 5. Record purchases and review your remaining balances.
 6. Update your plan when income or expenses change.
 
+## Try a one-week spending check
+
+Suppose you set aside $320 for groceries this month. Two trips cost $54 and $38. Enter both purchases and check that the category has $228 left. With three shopping trips still to go, that works out to $76 per trip.
+
+If you want to test a change, choose one optional expense for the week and use the [30-day no-spend tracker](https://everydollargrows.com/30-day-no-spend-challenge/) to mark the days you skipped it. Record the purchases you actually make in Simple Budget. At the end of the week, compare what you spent with your plan before counting anything as savings.
+
 ## Who Is It For?
 
 Simple Budget is designed for:
